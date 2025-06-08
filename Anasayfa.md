@@ -1,4 +1,4 @@
-# Welcome to the RateDistributionEngine wiki!
+# RateDistributionEngine rehber sayfasına hoşgeldiniz!
 
 ### İçerik:
 - [Kurulum ve Çalıştırma](Kurulum-ve-Çalıştırma)

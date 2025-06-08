@@ -28,7 +28,7 @@ export function calculateMeanRate(bids, asks) {
 }  
   
 export function hasAtLeastOnePercentDiff(rate1_bid, rate1_ask, rate2_bid, rate2_ask) {
-	// fonksiyon gövdesi   
+    // fonksiyon gövdesi   
 }  
   
 export function calculateUSDMID(bids, asks) {  

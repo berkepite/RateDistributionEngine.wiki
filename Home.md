@@ -5,6 +5,6 @@
 - [Calculators API](Calculators-API)
 - [Subscribers](Subscribers)
 - [Mail Service](Mail-Service)
-- [Platformlar](Platformlar)
+- [Platforms](Platforms)
 - [Rate Loading](Rate-Loading)
 - [Remote Control](Remote-Control)

@@ -18,9 +18,10 @@
 1. Subscriber sınıfı ve config sınıfı yazılıp derlenir, JAR haline getirilip subscribers klasörüne kopyalanır.
 2. Subscriber için config dosyası hazırlanıp subscribers klasörüne kopyalanır.
 
-![[Pasted image 20250608215533.png]]
+![img](https://github.com/user-attachments/assets/f2f0d82a-a162-4725-8c86-1b9f97cfb77f)
 
 *tcp-config.yaml*
+
 ```yaml
 name: tcp_subscriber  
 classPath: com.berkepite.RateDistributionEngine.TCPSubscriber  

@@ -1,4 +1,4 @@
-### Welcome to the RateDistributionEngine wiki!
+# Welcome to the RateDistributionEngine wiki!
 
 İçerik:
 - 

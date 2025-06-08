@@ -6,5 +6,5 @@
 - [Subscribers](Subscribers)
 - [Mail Service](Mail-Service)
 - [Platformlar](Platformlar)
-- [Platformlar](Platformlar)
+- [Rate Loading](Rate-Loading)
 - [Remote Control](Remote-Control)

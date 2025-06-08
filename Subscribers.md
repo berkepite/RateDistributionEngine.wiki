@@ -23,18 +23,18 @@
 *tcp-config.yaml*
 
 ```yaml
-name: tcp_subscriber  
-classPath: com.berkepite.RateDistributionEngine.TCPSubscriber  
-className: TCPSubscriber  
-url: tcp-platform  
-port: 8080  
-username: client  
-password: 2345  
-includeRates:  
-excludeRates:  
-requestInterval: 2000  
-requestTimeout: 10000  
+name: rest_subscriber
+classPath: com.berkepite.RateDistributionEngine.RestSubscriber
+className: RestSubscriber
+url: http://rest-platform:8080
+port: 8080
+username: client
+password: 1234
+includeRates:
+excludeRates:
+requestInterval: 2000
 requestRetryLimit: 5
+healthRequestRetryLimit: 5
 ```
 
 3. Subscriber için `application-config.yaml` dosyasına *subscriber-binding* girdisi eklenir.

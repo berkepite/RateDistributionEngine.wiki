@@ -1,7 +1,7 @@
 Gerekenler:
 - [Docker](https://www.docker.com/)
 - [Docker Compose](https://docs.docker.com/compose/)
-- GraalVM 23+ (derlenecekse)
+- Java JDK 23+
 ### 1. Reponun klonlanması
 
 ```bash

@@ -85,5 +85,3 @@ def calculate_for_USD_TRY(bids, asks):
 
 `RDE_RATE_CALCULATION_STRATEGY: PYTHON`
 `RDE_RATE_CALCULATOR_PATH: /app/rate_calculators/my-calculator.py`
-
----

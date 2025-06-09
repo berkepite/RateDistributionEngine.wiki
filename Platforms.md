@@ -3,6 +3,7 @@
 - Platformlardan biri TCP biri REST API ile veri sağlayacak şekilde geliştirilmiştir.
 - TCP platformu standalone bir java uygulamasıdır.
 - Platformlarda veri simulasyonu özelliği vardır. Veri simülasyonunun *düşük*, *orta*, *yüksek* gibi dalgalanma seçenekleri vardır.
+- Platformların ilk verileri docker-compose dosyasına mount edilerek verilebilir.
 ### REST Platform Format  
   
 ```json  

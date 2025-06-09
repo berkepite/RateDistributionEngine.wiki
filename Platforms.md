@@ -1,9 +1,25 @@
-### Genel Bakış
+## Genel Bakış
 
 - Platformlardan biri TCP biri REST API ile veri sağlayacak şekilde geliştirilmiştir.
 - TCP platformu standalone bir java uygulamasıdır.
 - Platformlarda veri simulasyonu özelliği vardır. Veri simülasyonunun *düşük*, *orta*, *yüksek* gibi dalgalanma seçenekleri vardır.
-### Kullanım
+### REST Platform Format  
+  
+```json  
+{  
+  "name": "USDTRY",
+   "bid": 34.44,
+   "ask": 35.43,
+   "timestamp": "2024-12-14T21:18:21"
+}  
+```
+
+### TCP Platform Format  
+  
+```  
+name=USDTRY|bid=34.44|ask=35.43|timestamp=2024-12-14T21:18:21  
+```
+## Kullanım
 
 ```yaml
 # platforma erişim sağlamak için kullanıcı ismi

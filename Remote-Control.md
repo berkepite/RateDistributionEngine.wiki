@@ -14,8 +14,8 @@ Uygulamayı dockerda ayağa hangi portta kaldırdıysak o porttan herhangi bir a
 | GET         | `/api/subscribers` | Yok                 | Yok                 | Tüm subscriber isimlerini listeler            |
 | POST        | `/api/subscribe`   | `subscriber={NAME}` | `["USD", "EUR"]`    | Subscriber'ı belirtilen rate'lere abone eder  |
 | POST        | `/api/unsubscribe` | `subscriber={NAME}` | `["USD", "EUR"]`    | Subscriber'ı belirtilen rate'lerden çıkarır   |
-| POST        | `/api/connect`     | `subscriber={NAME}` | Yok                 | Subscriber'ı platforma bağlar                 |
-| POST        | `/api/disconnect`  | `subscriber={NAME}` | Yok                 | Subscriber'ı platformla bağlantısını keser    |
+| GET         | `/api/connect`     | `subscriber={NAME}` | Yok                 | Subscriber'ı platforma bağlar                 |
+| GET         | `/api/disconnect`  | `subscriber={NAME}` | Yok                 | Subscriber'ı platformla bağlantısını keser    |
 
 
 #### Örnek:

@@ -20,7 +20,7 @@
 
 ![img](https://github.com/user-attachments/assets/f2f0d82a-a162-4725-8c86-1b9f97cfb77f)
 
-*tcp-config.yaml*
+*rest-config.yaml*
 
 ```yaml
 name: rest_subscriber

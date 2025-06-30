@@ -39,6 +39,7 @@ healthRequestRetryLimit: 5
 
 3. Subscriber için `application-config.yaml` dosyasına *subscriber-binding* girdisi eklenir.
 
+*application-config.yaml*
 ```yml
 app:  
   coordinator:  

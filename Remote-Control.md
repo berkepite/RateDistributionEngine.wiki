@@ -12,8 +12,8 @@ Uygulamayı dockerda ayağa hangi portta kaldırdıysak o porttan herhangi bir a
 | ----------- | ------------------ | ------------------- | ------------------- | --------------------------------------------- |
 | GET         | `/api/ping`        | Yok                 | Yok                 | Servisin çalıştığını test eder (`pong` döner) |
 | GET         | `/api/subscribers` | Yok                 | Yok                 | Tüm subscriber isimlerini listeler            |
-| POST        | `/api/subscribe`   | `subscriber={NAME}` | `["USD", "EUR"]`    | Subscriber'ı belirtilen rate'lere abone eder  |
-| POST        | `/api/unsubscribe` | `subscriber={NAME}` | `["USD", "EUR"]`    | Subscriber'ı belirtilen rate'lerden çıkarır   |
+| POST        | `/api/subscribe`   | `subscriber={NAME}` | `["USD_TRY", "EUR_USD", "GBP_USD"]`    | Subscriber'ı belirtilen rate'lere abone eder  |
+| POST        | `/api/unsubscribe` | `subscriber={NAME}` | `["EUR_USD", "GBP_USD"]`    | Subscriber'ı belirtilen rate'lerden çıkarır   |
 | GET         | `/api/connect`     | `subscriber={NAME}` | Yok                 | Subscriber'ı platforma bağlar                 |
 | GET         | `/api/disconnect`  | `subscriber={NAME}` | Yok                 | Subscriber'ı platformla bağlantısını keser    |
 

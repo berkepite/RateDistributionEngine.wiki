@@ -38,7 +38,7 @@ APPLICATION_PROFILE: prod
 # simülator aktifliği
 SIMULATOR_ENABLED: true  
 # simülator dalgalanma yoğunluğu
-SIMULATOR_INTENSITY: med # low, med, high
+SIMULATOR_INTENSITY: med # min, med, high
 ```
 
 TCP platformu için yukarıdaki parametreler sağlanarak platform ayağa kaldırılabilir.
@@ -57,7 +57,7 @@ SPRING_PROFILES_ACTIVE: prod
 # simülator aktifliği
 SIMULATOR_ENABLED: true  
 # simülator dalgalanma yoğunluğu
-SIMULATOR_INTENSITY: med # low, med, high
+SIMULATOR_INTENSITY: med # min, med, high
 ```
 
 REST platformu için yukarıdaki parametreler sağlanarak platform ayağa kaldırılabilir.
